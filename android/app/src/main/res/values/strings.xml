@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Busya Contacts</string>
+    <string name="shortcut_new_contact">Новый контакт</string>
+    <string name="shortcut_dialpad">Набор номера</string>
+    <string name="shortcut_my_qr">Мой QR-код</string>
+    <string name="shortcut_events">Даты и события</string>
+    <string name="ice_tile_label">ICE Медкарта</string>
+</resources>

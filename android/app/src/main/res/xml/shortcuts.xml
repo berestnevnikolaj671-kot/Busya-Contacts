@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="sc_new_contact"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_add"
+        android:shortcutShortLabel="@string/shortcut_new_contact"
+        android:shortcutLongLabel="@string/shortcut_new_contact">
+        <intent
+            android:action="org.busya.contacts.SHORTCUT_NEW_CONTACT"
+            android:targetPackage="org.busya.contacts"
+            android:targetClass="org.busya.contacts.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="sc_dialpad"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_dialpad"
+        android:shortcutShortLabel="@string/shortcut_dialpad"
+        android:shortcutLongLabel="@string/shortcut_dialpad">
+        <intent
+            android:action="org.busya.contacts.SHORTCUT_DIALPAD"
+            android:targetPackage="org.busya.contacts"
+            android:targetClass="org.busya.contacts.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="sc_my_qr"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_qr"
+        android:shortcutShortLabel="@string/shortcut_my_qr"
+        android:shortcutLongLabel="@string/shortcut_my_qr">
+        <intent
+            android:action="org.busya.contacts.SHORTCUT_MY_QR"
+            android:targetPackage="org.busya.contacts"
+            android:targetClass="org.busya.contacts.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="sc_events"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_events"
+        android:shortcutShortLabel="@string/shortcut_events"
+        android:shortcutLongLabel="@string/shortcut_events">
+        <intent
+            android:action="org.busya.contacts.SHORTCUT_EVENTS"
+            android:targetPackage="org.busya.contacts"
+            android:targetClass="org.busya.contacts.MainActivity" />
+    </shortcut>
+</shortcuts>

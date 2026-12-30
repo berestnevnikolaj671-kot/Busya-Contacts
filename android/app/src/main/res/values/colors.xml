@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#3F51B5</color>
+    <color name="m3_primary">#4355B9</color>
+    <color name="m3_surface">#FAF8FF</color>
+    <color name="m3_surface_dark">#121318</color>
+</resources>
